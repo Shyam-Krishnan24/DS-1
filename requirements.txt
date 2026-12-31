@@ -1,0 +1,35 @@
+# Data Analysis
+pandas
+numpy
+scipy
+
+# Visualization
+matplotlib
+seaborn
+plotly
+
+# Machine Learning
+scikit-learn
+statsmodels
+
+# SQL
+sqlalchemy
+psycopg2-binary
+pymysql
+
+# Kaggle Dataset
+kaggle
+kagglehub
+
+# Jupyter
+jupyterlab
+ipykernel
+
+# File Handling
+openpyxl
+pyarrow
+
+# Utilities
+requests
+tqdm
+python-dotenv
